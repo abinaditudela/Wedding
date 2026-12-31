@@ -75,9 +75,21 @@ details p{padding-top:8px}
 <section style="padding-inline:8px">
   <h2>Reserva la fecha</h2>
   <div class="tiras">
-    <div style="background-image:url(foto1.jpg)">09</div>
-    <div style="background-image:url(foto2.jpg)">01</div>
-    <div style="background-image:url(foto3.jpg)">27</div>
+    <div style="position:relative; overflow:hidden">
+      <img src="foto1.jpg" alt="Abinadi y Nayeli"
+           style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center">
+      <span style="position:relative">09</span>
+    </div>
+    <div style="position:relative; overflow:hidden">
+      <img src="foto2.jpg" alt="Abinadi y Nayeli"
+           style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center">
+      <span style="position:relative">01</span>
+    </div>
+    <div style="position:relative; overflow:hidden">
+      <img src="foto3.jpg" alt="Abinadi y Nayeli"
+           style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center">
+      <span style="position:relative">27</span>
+    </div>
   </div>
 </section>
 
@@ -182,8 +194,8 @@ const DATOS = {
     ["Qué puedo regalarles?", "Tenerte con nosotros ya es un regalo. Y si quieres apoyar a este par de pichoncitos a empezar su nidito, todo detalle será recibido con mucho amor. En la fiesta habrá un QR por si prefieres hacerlo en efectivo."]
   ],
   cuentaHasta: "2027-01-09T15:30:00-04:00",
-  whatsappInvitadosNovio: "59179353828",
-  whatsappInvitadosNovia: "59179352506",
+  whatsappInvitadosNovio: "59179352506",
+  whatsappInvitadosNovia: "59179353828",
   supabaseUrl: "",
   supabaseKey: ""
 };
