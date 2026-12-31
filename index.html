@@ -146,15 +146,33 @@ details p{padding-top:8px}
   </form>
 </section>
 
-<div class="galeria">
-  <img src="foto1.jpg" alt="Los novios" onerror="this.remove()">
-  <img src="foto2.jpg" alt="Los novios" onerror="this.remove()">
-  <img src="foto3.jpg" alt="Los novios" onerror="this.remove()">
-  <img src="foto4.jpg" alt="Los novios" loading="lazy" onerror="this.remove()">
-  <img src="foto5.jpg" alt="Los novios" loading="lazy" onerror="this.remove()">
-  <img src="foto6.jpg" alt="Los novios" loading="lazy" onerror="this.remove()">
-  <img src="foto7.jpg" alt="Los novios" loading="lazy" onerror="this.remove()">
-</div>
+<section style="padding-inline:0">
+  <h2>Nuestros momentos</h2>
+  <div id="carrusel" style="display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; padding:0 12% 12px">
+    <img src="foto1.jpg" alt="Los novios" onerror="this.remove()">
+    <img src="foto2.jpg" alt="Los novios" onerror="this.remove()">
+    <img src="foto3.jpg" alt="Los novios" onerror="this.remove()">
+    <img src="foto4.jpg" alt="Los novios" onerror="this.remove()">
+    <img src="foto5.jpg" alt="Los novios" onerror="this.remove()">
+    <img src="foto6.jpg" alt="Los novios" onerror="this.remove()">
+    <img src="foto7.jpg" alt="Los novios" onerror="this.remove()">
+  </div>
+  <button type="button" class="boton" onclick="mover(-1)" aria-label="Foto anterior">❮</button>
+  <button type="button" class="boton" onclick="mover(1)" aria-label="Foto siguiente">❯</button>
+</section>
+<style>
+  #carrusel img{flex:0 0 100%; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:8px; scroll-snap-align:center}
+</style>
+<script>
+  const carrusel = document.getElementById("carrusel");
+  function mover(sentido){
+    const paso = carrusel.querySelector("img").offsetWidth + 12;
+    const fin = carrusel.scrollLeft + carrusel.clientWidth >= carrusel.scrollWidth - 5;
+    if (sentido > 0 && fin) carrusel.scrollLeft = 0;
+    else carrusel.scrollBy({left: sentido * paso});
+  }
+  setInterval(() => mover(1), 4000);
+</script>
 
 <section id="faq">
   <h2>Tienes preguntas?</h2>
