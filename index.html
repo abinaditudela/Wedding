@@ -111,7 +111,10 @@ details p{padding-top:8px}
   <div id="eventos"></div>
 </section>
 
-<img class="arco" src="foto5.jpg" alt="Abinadi y Nayeli al atardecer">
+<div class="arco" style="overflow:hidden">
+  <img src="foto5.jpg" alt="Abinadi y Nayeli al atardecer"
+       style="width:100%; height:100%; object-fit:cover; transform:scale(1.5); transform-origin:50% 60%">
+</div>
 
 <section>
   <p class="esp" id="arriba">FALTAN</p>
@@ -161,7 +164,7 @@ details p{padding-top:8px}
   <button type="button" class="boton" onclick="mover(1)" aria-label="Foto siguiente">❯</button>
 </section>
 <style>
-  #carrusel img{flex:0 0 100%; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:8px; scroll-snap-align:center}
+  #carrusel img{flex:0 0 62%; max-width:230px; aspect-ratio:3/4; object-fit:cover; border-radius:14px; box-shadow:0 6px 18px #5a423825; scroll-snap-align:center}
 </style>
 <script>
   const carrusel = document.getElementById("carrusel");
